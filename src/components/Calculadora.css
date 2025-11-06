@@ -1,0 +1,39 @@
+button{
+  font-size: 2em;
+  height: 2em;
+  border-radius: 5em;
+  width: 2em;
+  color: #C71585;
+  margin: 0.2em;
+}
+
+.wrapper{
+  background-color: pink;
+  border-radius: 2em;
+  padding: 0.4em;
+}
+
+button:hover{
+  cursor: pointer;
+}
+
+.pink{
+  background-color: #FF69B4;
+  color: white;
+}
+
+.result{
+  color: white;
+  display: flex;
+  justify-content: right;
+  margin-right: 1.3em;
+  font-size: 2.5em;
+}
+
+.content {
+  background: #FFF0F5;
+  height: 46.1em;
+  width: 95.5em;  
+  display: flex;
+  align-items: center;
+}
